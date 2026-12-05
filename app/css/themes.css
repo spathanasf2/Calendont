@@ -172,8 +172,8 @@
 }
 
 /* The prompt before the title: "~$ october 2026". */
-:root[data-tty] .prompt { display: inline; margin-right: 0.55ch; color: var(--accent); font-weight: 400; }
-:root[data-tty] .prompt::before { content: "you@calendont:~$"; }
+:root[data-tty] .title .prompt { display: inline; margin-right: 0.55ch; color: var(--accent); font-weight: 400; }
+:root[data-tty] .title .prompt::before { content: "you@calendont:~$"; }
 
 :root[data-tty] .sheet-title { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
 :root[data-tty] .sheet-head {
@@ -332,7 +332,7 @@
 
 @media (max-width: 720px) {
   :root[data-tty] { --title-size: 18px; }
-  :root[data-tty] .prompt::before { content: "~$"; }
+  :root[data-tty] .title .prompt::before { content: "~$"; }
   :root[data-skin="synthwave"] { --title-size: 17px; --title-spacing: 0.1em; }
   :root[data-skin="rose"] { --title-size: 24px; }
 }

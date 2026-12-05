@@ -4,7 +4,7 @@
 // tells browsers there is an update.
 
 // <stamp>
-const VERSION = '0d8ea10a6488';
+const VERSION = '4f87c9b1b527';
 const ASSETS = [
   './css/app.css',
   './css/themes.css',

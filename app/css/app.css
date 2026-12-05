@@ -89,7 +89,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 
-html, body { height: 100%; margin: 0; }
+/* The app is exactly one screen tall; only views inside it scroll. */
+html, body { height: 100%; margin: 0; overflow: hidden; }
 
 body {
   background: var(--bg);
@@ -198,7 +199,7 @@ a { color: var(--accent); }
   text-overflow: ellipsis;
 }
 #title-sub { font-weight: 400; font-style: normal; color: var(--text-2); }
-.prompt { display: none; }
+.title .prompt { display: none; }
 
 .tools { display: flex; align-items: center; gap: 10px; flex: none; }
 
